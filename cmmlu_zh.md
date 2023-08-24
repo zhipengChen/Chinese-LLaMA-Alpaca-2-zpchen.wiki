@@ -90,4 +90,4 @@ python eval.py \
 ~~~
 其中score为准确率，num为测试的总样本条数，correct为正确的数量。
 
-⚠️ ****注意，当在测试集上预测时（do_test=True），score和correct将正常输出，并且会输出预测文件，为正常现象。**** CMMLU官方只提供测试集，具体请参考CMMLU官方提交流程。
+⚠️ ****注意，当在测试集上预测时（do_test=True），我们需要复制一份test集合命名为val，CMMLU官方只提供了test**** 具体请参考CMMLU官方提交流程。
