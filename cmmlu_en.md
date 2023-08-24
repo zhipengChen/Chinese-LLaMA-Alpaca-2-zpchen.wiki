@@ -28,7 +28,6 @@ python eval.py \
     --temperature 0.2 \
     --n_times 1 \
     --ntrain 5 \
-    --do_test False \
     --output_dir ${output_path} \
     --input_dir ./data \
 ~~~
@@ -56,8 +55,6 @@ python eval.py \
 * output_dir: Output path of results
 
 * input_dicr: Path of input data
-
-* do_test: Whether to evaluate on the valid or test set: evaluate on the valid set when do_test=False and on the test set when do_test=True
 
 # Evaluation Output
 * The evaluation script creates directories outputs\take* when finishing evaluation, where * is a number ranges from 0 to n_times-1, storing the results of the n_times repeated evaluations respectively.
