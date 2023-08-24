@@ -82,8 +82,8 @@ python eval.py \
   "All": {
     "score": 0.3559834,
     "num": 11582,
-  "correct": 41230.0
-}
+    "correct": 41230.0
+    }
 ~~~
 其中score为准确率，num为测试的总样本条数，correct为正确的数量。
 
