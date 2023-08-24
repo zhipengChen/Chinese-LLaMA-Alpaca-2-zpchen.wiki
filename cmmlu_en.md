@@ -28,7 +28,6 @@ python eval.py \
     --temperature 0.2 \
     --n_times 1 \
     --ntrain 5 \
-    --do_save_csv False \
     --do_test False \
     --output_dir ${output_path} \
     --input_dir ./data \
@@ -54,8 +53,6 @@ python eval.py \
 
 * n_times: The number of repeated evaluations. Folders will be generated under output_dir corresponding to the specified number of times
 
-* do_save_csv: Whether to save the model outputs, extracted answers, etc. in csv files
-
 * output_dir: Output path of results
 
 * input_dicr: Path of input data
@@ -65,9 +62,9 @@ python eval.py \
 # Evaluation Output
 * The evaluation script creates directories outputs\take* when finishing evaluation, where * is a number ranges from 0 to n_times-1, storing the results of the n_times repeated evaluations respectively.
 
-* In each outputs\take*, there will be a submission.json and a summary.json . If do_save_csv=True, there will be also 67 csv files that contain model outputs, extracted answers for each subject, etc.
+* In each outputs\take*, there will be a submission.json and a summary.json .
 
-* submission.json stores generated answers in the official submission form, and can be submitted for evaluation:
+* submission.json stores generated answers :
 ~~~
 {
     "computer_network": {
@@ -92,5 +89,3 @@ python eval.py \
 }
 ~~~
 where score is the overall accuracy, num is the total number of evaluation examples, and correct is the number of correct predictions.
-
-⚠️****Note that when evaluating on the test set (do_test=True), we should copy the test as val since CMMLU provided the test set with label but no val set.****  For detailed instructions, please refer to the official submission process provided by CMMLU.
