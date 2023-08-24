@@ -12,14 +12,12 @@ unzip cmmlu_v1_0_1.zip -d data
 # 运行预测脚本
 运行以下脚本：
 ~~~
-model_path=path/to/
-model_name=chinese_llama2_or_alpaca2
+model_path=path/to/chinese_llama2_or_alpaca2
 output_path=path/to/your_output_dir
 
 cd scripts/cmmlu
 python eval.py \
     --model_path ${model_path} \
-    --model_name ${model_name} \
     --cot False \
     --few_shot False \
     --with_prompt True \
@@ -32,9 +30,7 @@ python eval.py \
     --input_dir './data'
 ~~~
 # 参数说明
-* model_path：待评测模型所在目录
-
-* model_name: 模型名称（model_path 下完整的Chinese-LLaMA-2或Chinese-Alpaca-2模型，非LoRA）
+* model_path：待评测模型所在目录（完整的Chinese-LLaMA-2或Chinese-Alpaca-2模型，非LoRA）
 
 * cot：是否使用chain-of-thought
 
@@ -91,4 +87,3 @@ python eval.py \
 ~~~
 其中score为准确率，num为测试的总样本条数，correct为正确的数量。
 
-⚠️ ****注意，当在测试集上预测时（do_test=True），我们需要复制一份test集合命名为val，CMMLU官方只提供了test**** 具体请参考CMMLU官方提交流程。
