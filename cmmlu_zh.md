@@ -10,11 +10,12 @@ unzip cmmlu_v1_0_1.zip -d data
 将data文件夹放置于本项目的scripts/cmmlu目录下。
 # 运行预测脚本
 运行以下脚本：
+`input=output`
 
 model_path=path/to/chinese_llama2_or_alpaca2
 output_path=path/to/your_output_dir
 
-cd scripts/ceval
+cd scripts/cmmlu
 python eval.py \
     --model_path ${model_path} \
     --cot False \
@@ -27,3 +28,4 @@ python eval.py \
     --do_save_csv False \
     --do_test False \
     --output_dir ${output_path} \
+    --input_dir './data'
