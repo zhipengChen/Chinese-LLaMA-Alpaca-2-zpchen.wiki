@@ -64,12 +64,12 @@ python eval.py \
 * submission.json stores generated answers :
 ~~~
 {
-    "computer_network": {
+    "arts": {
         "0": "A",
         "1": "B",
         ...
     },
-      "marxism": {
+      "nutration": {
         "0": "B",
         "1": "A",
         ...
