@@ -61,12 +61,12 @@ python eval.py \
 * submission.json为生成的存储模型评测答案的文件，形式如：
 ~~~
 {
-    "computer_network": {
+    "arts": {
         "0": "A",
         "1": "B",
         ...
     },
-      "marxism": {
+      "nutration": {
         "0": "B",
         "1": "A",
         ...
