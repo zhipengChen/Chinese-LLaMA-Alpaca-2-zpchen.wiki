@@ -9,7 +9,7 @@ Download the dataset from the path specified in official [CMMLU](https://github.
 wget https://huggingface.co/datasets/haonan-li/cmmlu/resolve/main/cmmlu_v1_0_1.zip
 unzip cmmlu_v1_0_1.zip -d data
 ~~~
-Move data to scripts/ceval directory of this project.
+Move data to scripts/cmmlu directory of this project.
 
 # Runing the Evaluation Script
 Run the following script:
@@ -18,7 +18,7 @@ Run the following script:
 model_path=path/to/chinese_llama2_or_alpaca2
 output_path=path/to/your_output_dir
 
-cd scripts/ceval
+cd scripts/cmmlu
 python eval.py \
     --model_path ${model_path} \
     --cot False \
@@ -31,7 +31,7 @@ python eval.py \
     --do_save_csv False \
     --do_test False \
     --output_dir ${output_path} \
-	--input_dir ./data
+    --input_dir ./data \
 ~~~
 ## Arguments
 * model_path: Path to the model to be evaluated (the full Chinese-LLaMA-2 model or Chinese-Alpaca-2 model, not LoRA)
@@ -93,4 +93,4 @@ python eval.py \
 ~~~
 where score is the overall accuracy, num is the total number of evaluation examples, and correct is the number of correct predictions.
 
-⚠️****Note that when evaluating on the test set (do_test=True), score and correct are 0 since there are no labels available.**** The test set results require submitting the submission.json file to the official CMMLU. For detailed instructions, please refer to the official submission process provided by CMMLU.
+⚠️****Note that when evaluating on the test set (do_test=True), we should copy the test as val since CMMLU provided the test set with label but no val set. **** For detailed instructions, please refer to the official submission process provided by CMMLU.
