@@ -7,12 +7,15 @@ In the following, we will introduce the prediction method for the CMMLU dataset.
 Download the dataset from the path specified in official [CMMLU](https://github.com/haonan-li/CMMLU), and unzip the file to the data folder:
 
 wget https://huggingface.co/datasets/haonan-li/cmmlu/resolve/main/cmmlu_v1_0_1.zip
+
 unzip cmmlu_v1_0_1.zip -d data
+
 Move data to scripts/ceval directory of this project.
 
 # Runing the Evaluation Script
 Run the following script:
 
+``
 model_path=path/to/chinese_llama2_or_alpaca2
 output_path=path/to/your_output_dir
 
@@ -30,6 +33,7 @@ python eval.py \
     --do_test False \
     --output_dir ${output_path} \
 	--input_dir ./data
+``
 ## Arguments
 model_path: Path to the model to be evaluated (the full Chinese-LLaMA-2 model or Chinese-Alpaca-2 model, not LoRA)
 
