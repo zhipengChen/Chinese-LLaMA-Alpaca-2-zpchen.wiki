@@ -82,10 +82,10 @@ python eval.py \
 ~~~
 * summary.json stores model evaluation results under 67 subjects, 5 broader categories and an overall average. For instance, The 'All' key at end the json file shows the overall average score:
 ~~~
-  "All": {
-    "score": 0.35958395,
-    "num": 1346,
-  "correct": 484.0
+    "All": {
+    "score": 0.3559834,
+    "num": 11582,
+  "correct": 41230.0
 }
 ~~~
 where score is the overall accuracy, num is the total number of evaluation examples, and correct is the number of correct predictions.
