@@ -15,7 +15,7 @@ Move data to scripts/ceval directory of this project.
 # Runing the Evaluation Script
 Run the following script:
 
-``test``
+~~~
 model_path=path/to/chinese_llama2_or_alpaca2
 output_path=path/to/your_output_dir
 
@@ -33,7 +33,7 @@ python eval.py \
     --do_test False \
     --output_dir ${output_path} \
 	--input_dir ./data
-``
+~~~
 ## Arguments
 model_path: Path to the model to be evaluated (the full Chinese-LLaMA-2 model or Chinese-Alpaca-2 model, not LoRA)
 
