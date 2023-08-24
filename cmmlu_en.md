@@ -93,4 +93,4 @@ python eval.py \
 ~~~
 where score is the overall accuracy, num is the total number of evaluation examples, and correct is the number of correct predictions.
 
-⚠️****Note that when evaluating on the test set (do_test=True), we should copy the test as val since CMMLU provided the test set with label but no val set. **** For detailed instructions, please refer to the official submission process provided by CMMLU.
+⚠️**Note that when evaluating on the test set (do_test=True), we should copy the test as val since CMMLU provided the test set with label but no val set. ** For detailed instructions, please refer to the official submission process provided by CMMLU.
