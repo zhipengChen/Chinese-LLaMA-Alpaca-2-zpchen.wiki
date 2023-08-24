@@ -12,12 +12,14 @@ unzip cmmlu_v1_0_1.zip -d data
 # 运行预测脚本
 运行以下脚本：
 ~~~
-model_path=path/to/chinese_llama2_or_alpaca2
+model_path=path/to/
+model_name=chinese_llama2_or_alpaca2
 output_path=path/to/your_output_dir
 
 cd scripts/cmmlu
 python eval.py \
     --model_path ${model_path} \
+    --model_name ${model_name} \
     --cot False \
     --few_shot False \
     --with_prompt True \
@@ -25,13 +27,14 @@ python eval.py \
     --temperature 0.2 \
     --n_times 1 \
     --ntrain 5 \
-    --do_save_csv False \
     --do_test False \
     --output_dir ${output_path} \
     --input_dir './data'
 ~~~
 # 参数说明
-* model_path：待评测模型所在目录（完整的Chinese-LLaMA-2或Chinese-Alpaca-2模型，非LoRA）
+* model_path：待评测模型所在目录
+
+* model_name: 模型名称（model_path 下完整的Chinese-LLaMA-2或Chinese-Alpaca-2模型，非LoRA）
 
 * cot：是否使用chain-of-thought
 
@@ -51,8 +54,6 @@ python eval.py \
 
 * n_times：指定评测的重复次数，将在output_dir下生成指定次数的文件夹
 
-* do_save_csv：是否将模型生成结果、提取的答案等内容保存在csv文件中
-
 * output_dir：指定评测结果的输出路径
 
 * input_dir: 指定评测数据的路径
@@ -62,7 +63,7 @@ python eval.py \
 # 评测输出
 * 模型预测完成后，生成目录outputs/take*，其中*代表数字，范围为0至n_times-1，分别储存了n_times次解码的结果。
 
-* outputs/take*下包含submission.json和summary.json两个json文件。若do_save_csv=True，还将包含52个保存的模型生成结果、提取的答案等内容的csv文件。
+* outputs/take*下包含submission.json和summary.json两个json文件。
 
 * submission.json为依据官方提交规范生成的存储模型评测答案的文件，形式如：
 ~~~
@@ -83,9 +84,9 @@ python eval.py \
 * summary.json包含模型在67个主题下、5个大类下和总体平均的评测结果。例如，json文件最后的All字段中会显示总体平均效果：
 ~~~
   "All": {
-    "score": 0.35958395,
-    "num": 1346,
-  "correct": 484.0
+    "score": 0.3559834,
+    "num": 11582,
+  "correct": 41230.0
 }
 ~~~
 其中score为准确率，num为测试的总样本条数，correct为正确的数量。
