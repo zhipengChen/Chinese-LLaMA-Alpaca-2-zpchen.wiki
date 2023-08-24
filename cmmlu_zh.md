@@ -25,7 +25,6 @@ python eval.py \
     --temperature 0.2 \
     --n_times 1 \
     --ntrain 5 \
-    --do_test False \
     --output_dir ${output_path} \
     --input_dir './data'
 ~~~
@@ -53,8 +52,6 @@ python eval.py \
 * output_dir：指定评测结果的输出路径
 
 * input_dir: 指定评测数据的路径
-
-* do_test：在valid或test集上测试：当do_test=False，在valid集上测试；当do_test=True，在test集上测试
 
 # 评测输出
 * 模型预测完成后，生成目录outputs/take*，其中*代表数字，范围为0至n_times-1，分别储存了n_times次解码的结果。
