@@ -85,7 +85,7 @@ python eval.py \
     "All": {
     "score": 0.3559834,
     "num": 11582,
-  "correct": 41230.0
-}
+    "correct": 41230.0
+    }
 ~~~
 where score is the overall accuracy, num is the total number of evaluation examples, and correct is the number of correct predictions.
