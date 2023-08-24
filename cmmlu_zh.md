@@ -61,7 +61,7 @@ python eval.py \
 
 * outputs/take*下包含submission.json和summary.json两个json文件。
 
-* submission.json为依据官方提交规范生成的存储模型评测答案的文件，形式如：
+* submission.json为生成的存储模型评测答案的文件，形式如：
 ~~~
 {
     "computer_network": {
