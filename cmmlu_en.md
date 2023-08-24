@@ -15,7 +15,7 @@ Move data to scripts/ceval directory of this project.
 # Runing the Evaluation Script
 Run the following script:
 
-``
+``test``
 model_path=path/to/chinese_llama2_or_alpaca2
 output_path=path/to/your_output_dir
 
